@@ -1,0 +1,114 @@
+.revenue-input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.revenue-input label {
+  font-weight: 700;
+  color: #212529;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.revenue-field {
+  flex: 1;
+  padding: 1rem 1.25rem;
+  border: 2px solid #dee2e6;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: white;
+  color: #212529;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.revenue-field::placeholder {
+  color: #adb5bd;
+  font-weight: 400;
+}
+
+.revenue-field:hover {
+  border-color: #adb5bd;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.revenue-field:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1), 0 2px 8px rgba(102, 126, 234, 0.15);
+  transform: translateY(-1px);
+}
+
+.file-upload-label {
+  cursor: pointer;
+  padding: 1rem;
+  border-radius: 10px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: white;
+  border: 2px solid #dee2e6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.file-upload-label:hover {
+  background-color: #f8f9fa;
+  border-color: #667eea;
+  box-shadow: 0 2px 6px rgba(102, 126, 234, 0.15);
+  transform: translateY(-1px);
+}
+
+.upload-button {
+  font-size: 1.25rem;
+  display: block;
+  line-height: 1;
+}
+
+.classification-badge {
+  padding: 0.875rem 1.25rem;
+  border-radius: 10px;
+  border: 2px solid;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.classification-label {
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.classification-value {
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-transform: capitalize;
+  letter-spacing: 0.02em;
+}
+
+.baseline-info {
+  color: #6c757d;
+  font-size: 0.8125rem;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: rgba(108, 117, 125, 0.05);
+  border-radius: 8px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+

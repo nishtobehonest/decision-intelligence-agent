@@ -84,6 +84,33 @@ npm run build
 
 The built files will be in the `dist/` directory.
 
+## Streamlit Deployment
+
+This project is a React app. To deploy on Streamlit Cloud, we serve the built `dist/` assets inside a Streamlit wrapper.
+
+### Local Run (Streamlit)
+
+1. Build the app:
+```bash
+npm run build
+```
+
+2. Install Python dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+3. Run Streamlit:
+```bash
+streamlit run streamlit_app.py
+```
+
+### Streamlit Cloud
+
+1. Commit `dist/`, `streamlit_app.py`, and `requirements.txt` to your repo.
+2. Create a new Streamlit app and set the main file to `streamlit_app.py`.
+3. When UI code changes, rebuild and commit `dist/` again.
+
 ## Usage
 
 ### Single Decision
@@ -271,4 +298,3 @@ This project is provided as-is for demonstration purposes.
 ## Contact
 
 For questions or issues, please refer to the codebase documentation or review the design principles in the "Segment Definitions" tab of the application.
-

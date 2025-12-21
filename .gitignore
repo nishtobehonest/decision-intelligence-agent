@@ -2,7 +2,7 @@
 node_modules/
 
 # Build output
-dist/
+# dist/ is committed for Streamlit Cloud deployment
 build/
 
 # Environment variables
@@ -33,4 +33,3 @@ coverage/
 # Misc
 .cache/
 .temp/
-
